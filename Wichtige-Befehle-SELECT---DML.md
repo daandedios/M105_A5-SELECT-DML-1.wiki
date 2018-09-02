@@ -17,11 +17,11 @@ FROM table_name;`
 -- DISTINCT SELECT --
 
 `SELECT DISTINCT column1, column2, ...
-FROM table_name;
+FROM table_name;`
 
-SELECT COUNT(DISTINCT Country) FROM Customers;
+`SELECT COUNT(DISTINCT Country) FROM Customers;`
 
-SELECT Count(*) AS DistinctCountries
+`SELECT Count(*) AS DistinctCountries
 FROM (SELECT DISTINCT Country FROM Customers);`
 ***
 -- WHERE Bedingung --
@@ -95,10 +95,11 @@ FROM table_name
 WHERE condition;`
 ***
 
--- COUNT
-SELECT COUNT(column_name)
+-- COUNT --
+`SELECT COUNT(column_name)
 FROM table_name
-WHERE condition;
+WHERE condition;`
+***
 
 -- AVG --
 
